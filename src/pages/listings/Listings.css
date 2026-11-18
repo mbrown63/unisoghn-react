@@ -1,11 +1,14 @@
 #listings {
-    background-color: #F5E6D3;
+    background: #F5E6D3;
     padding: 50px 20px;
     text-align: center;
 }
 
-#listings h2 {
+#listings h2, .studio-modal h3 {
     color: #8B0000;
+}
+
+#listings h2 {
     font-size: 35px;
     margin-bottom: 15px;
 }
@@ -24,14 +27,87 @@
     text-align: left;
 }
 
-@media only screen and (min-width: 500px) {
+.studio-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: #000a;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.studio-modal {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 8px;
+    position: relative;
+    text-align: left;
+}
+
+.studio-modal img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.studio-modal-info {
+    padding: 20px;
+}
+
+.studio-form {
+    max-width: 600px;
+    margin: 50px auto 0;
+    padding: 30px;
+    background: white;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.studio-form form {
+    display: grid;
+    gap: 12px;
+}
+
+.studio-form input, .studio-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+.studio-form button {
+    background: #8B0000;
+    color: white;
+    border: 0;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.studio-modal-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #8B0000;
+    color: white;
+    border: 0;
+    border-radius: 50%;
+    padding: 5px 12px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+@media (min-width: 500px) {
     .studio-list {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media only screen and (min-width: 900px) {
+@media (min-width: 900px) {
     .studio-list {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(3, 1fr);
     }
 }
