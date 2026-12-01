@@ -79,12 +79,32 @@
     border: 1px solid #ccc;
 }
 
+.studio-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.studio-form input[type="file"] {
+    background: #F5E6D3;
+}
+
 .studio-form button {
     background: #8B0000;
     color: white;
     border: 0;
     padding: 12px;
     cursor: pointer;
+    border-radius: 4px;
+}
+
+.studio-form button:hover {
+    background: #600000;
+}
+
+.studio-form p[role="status"] {
+    color: #8B0000;
+    font-weight: bold;
+    margin-top: 20px;
 }
 
 .studio-modal-close {
