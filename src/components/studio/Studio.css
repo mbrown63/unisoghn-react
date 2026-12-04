@@ -54,8 +54,29 @@
     padding: 12px;
     cursor: pointer;
     border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.2s;
 }
 
 .studio-actions button:hover {
     background: #600000;
+}
+
+
+
+.studio-actions button:first-child {
+    background: #8B0000;
+}
+
+.studio-actions button:last-child {
+    background: black;
+}
+
+.studio-actions button:first-child:hover {
+    background: #600000;
+}
+
+.studio-actions button:last-child:hover {
+    background: #333;
 }
